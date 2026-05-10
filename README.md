@@ -1,6 +1,6 @@
-# Problem Set 2: Social Simulation Experiments
+# Social Simulation Experiments
 
-This repository runs the full social-simulation pipeline described in the main text for pset 2:
+This repository runs the full social-simulation pipeline:
 1. Generate personas with BFI-conditioned life stories
 2. Simulate multi-agent interaction across three scenarios
 3. Run analysis
